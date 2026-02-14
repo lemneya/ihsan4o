@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "validated": true,
+  "gates": [
+    "IDENTITY-0",
+    "CIRO-LOOP-0",
+    "GOVERNOR-LOOP-0",
+    "MEMORY-0",
+    "AGENT-GUIDANCE-0"
+  ]
+}
